@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="اكتشف تجربة طعام استثنائية">
+  <title>NOIR | تجربة طعام استثنائية</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">N<span>O</span>IR.</a>
+
+  <nav>
+    <a href="#home" data-i18n="home">الرئيسية</a>
+    <a href="#menu" data-i18n="menu">القائمة</a>
+    <a href="#offers" data-i18n="offers">العروض</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="languageBtn">EN</button>
+    <button id="cartBtn" class="cart-button">
+      🛍 <span id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="eyebrow" data-i18n="eyebrow">THE ART OF TASTE</span>
+
+    <h1 data-i18n="heroTitle">
+      مش مجرد أكل..<br>
+      دي حكاية <span>طعم.</span>
+    </h1>
+
+    <p data-i18n="heroDescription">
+      اكتشف تجربة مختلفة، حيث يلتقي الإبداع بأجود المكونات.
+    </p>
+
+    <a href="#menu" class="primary-btn" data-i18n="explore">
+      اكتشف القائمة ←
+    </a>
+  </div>
+
+  <div class="hero-decoration">
+    <div class="hero-circle"></div>
+    <div class="hero-label">EST. 2026</div>
+  </div>
+</section>
+
+<section class="featured">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow" data-i18n="special">OUR SPECIALTIES</span>
+      <h2 data-i18n="featuredTitle">اختياراتنا المميزة</h2>
+    </div>
+  </div>
+
+  <div id="featuredProducts" class="featured-grid"></div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow" data-i18n="menuLabel">DISCOVER OUR MENU</span>
+      <h2 data-i18n="menuTitle">قائمة الطعام</h2>
+    </div>
+  </div>
+
+  <div class="menu-toolbar">
+    <div id="categories" class="categories"></div>
+    <input id="searchInput" type="search" placeholder="ابحث عن وجبتك...">
+  </div>
+
+  <div id="productsGrid" class="products-grid"></div>
+</section>
+
+<section class="offers" id="offers">
+  <span class="eyebrow">SPECIAL OFFERS</span>
+  <h2 data-i18n="offerTitle">لحظات تستحق الاحتفال</h2>
+  <p data-i18n="offerDescription">اكتشف عروضنا واستمتع بتجربة استثنائية.</p>
+</section>
+
+</main>
+
+<div id="cartOverlay" class="overlay">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2 data-i18n="yourCart">سلة مشترياتك</h2>
+      <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="total-row">
+        <span data-i18n="total">الإجمالي</span>
+        <strong id="cartTotal">0 EGP</strong>
+      </div>
+
+      <textarea id="orderNotes" placeholder="ملاحظات إضافية..."></textarea>
+
+      <button id="checkoutBtn" class="primary-btn checkout">
+        اطلب الآن عبر واتساب
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <a href="#" class="logo">N<span>O</span>IR.</a>
+  <p>© 2026 NOIR. All rights reserved.</p>
+  <a href="https://wa.me/201026656385" target="_blank">WhatsApp ↗</a>
+</footer>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
